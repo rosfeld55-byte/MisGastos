@@ -1,0 +1,8 @@
+{
+  "appId": "com.rosfeld.misgastos",
+  "appName": "Mis gastos",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}
